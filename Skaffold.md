@@ -1,6 +1,6 @@
 # Requirements
 - Ubuntu Server 22.04 LTS (64-bit server OS for arm64 architectures)
-- Raspberry Pi
+
 -----
 ## [Install Skaffold for Linux ARMv8 (arm64)](https://skaffold.dev/docs/install/)
 ```shell
