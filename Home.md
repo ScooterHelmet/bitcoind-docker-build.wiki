@@ -6,11 +6,11 @@ Welcome to the bitcoind-docker-build wiki!
   * _Note: Connect Raspberry Pi to the router with Cat6 cable_
 * **Raspberry Pi Model**: [4B (4GB) or higher](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/ref=sr_1_3?dchild=1&keywords=Raspberry+Pi+4B&qid=1629051651&sr=8-3) 
 * **Recommended Imager:** [Official Raspberry Pi Imager](https://www.raspberrypi.org/software/)  
-* **OS Image**: [Ubuntu Server 20.04.2 LTS](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes)
+* **OS Image**: Ubuntu Server 22.04 LTS
   * _Note: Raspberry Pi Imager v1.4 will display 2 options: `32-bit` & `64-bit`, choose the 64-bit server OS)_
 
 
-## Running `bitcoin-docker-build`
+## Securely connect to the remote ubuntu server running on your Raspberry Pi 4B
 1. Find your Raspberry Pi address (using MacOS) 
 ```shell
 ping ubuntu
