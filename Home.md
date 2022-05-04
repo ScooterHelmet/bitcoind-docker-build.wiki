@@ -66,21 +66,3 @@ $ sudo ssh ubuntu@192.168.50.178
  *** System restart required ***
  Last login: Sun Aug 15 15:49:51 2021 from 192.168.50.176
 ```
-
-3. Clone Source
-```shell
-git clone https://github.com/ScooterHelmet/bitcoind-docker-build.git
-cd bitcoind-docker-build/
-```
-
-4. Install a firewall
-```shell
-apt install -y ufw
-ufw default deny incoming
-ufw default allow outgoing
-```
-
-5. Configure firewall
-```shell
-//TBA
-```
