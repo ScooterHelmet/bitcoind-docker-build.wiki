@@ -24,7 +24,7 @@ curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-
 sudo install minikube-linux-arm64 /usr/local/bin/minikube
 ```
 
-## Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04)
+## [Install Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04)
 ```shell
 sudo apt update && \
 sudo apt install apt-transport-https ca-certificates curl software-properties-common && \
