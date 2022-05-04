@@ -73,21 +73,14 @@ git clone https://github.com/ScooterHelmet/bitcoind-docker-build.git
 cd bitcoind-docker-build/
 ```
 
-4. Install [docker](https://docs.docker.com/engine/install/ubuntu/) and [nvm](https://github.com/nvm-sh/nvm) 
-```shell
-chmod u+x scripts/ubuntu-*      
-./scripts/ubuntu-docker_install.sh
-./scripts/ubuntu-nvm_install.sh
-```
-
-5. Install a firewall
+4. Install a firewall
 ```shell
 apt install -y ufw
 ufw default deny incoming
 ufw default allow outgoing
 ```
 
-6. Configure firewall
+5. Configure firewall
 ```shell
 //TBA
 ```
