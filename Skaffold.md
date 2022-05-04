@@ -8,7 +8,7 @@ curl -Lo skaffold https://storage.googleapis.com/skaffold/releases/latest/skaffo
 sudo install skaffold /usr/local/bin/
 ```
 -----
-Download the latest stable release of kubectl and respective checksum file, then validate
+[Install Kubectl](https://linux-packages.com/ubuntu-jammy-jellyfish/package/kubernetes)
 ```shell
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl" && \
 curl -LO "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256" && \
@@ -19,4 +19,5 @@ Install kubectl
 sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl`
 ```
 -----
+
 https://minikube.sigs.k8s.io/docs/start/
