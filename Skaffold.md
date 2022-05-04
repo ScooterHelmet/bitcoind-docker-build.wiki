@@ -2,11 +2,17 @@
 - Ubuntu Server 22.04 LTS (64-bit server OS for arm64 architectures)
 - Raspberry Pi
 -----
-Install Skaffold
+Install Skaffold for Linux ARMv8 (arm64)
 ```shell
 curl -Lo skaffold https://storage.googleapis.com/skaffold/releases/latest/skaffold-linux-arm64 && \
 sudo install skaffold /usr/local/bin/
 ```
 -----
-https://kubernetes.io/docs/tasks/tools/install-kubectl/
+Install kubectl
+```shell
+curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl" && \
+curl -LO "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256" && \
+echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check
+```
+
 https://minikube.sigs.k8s.io/docs/start/
