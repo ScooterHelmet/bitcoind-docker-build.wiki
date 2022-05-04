@@ -45,3 +45,6 @@ su - ${USER}
 ```shell
 groups
 ```
+
+### Skaffold is ready
+<img width="70%" src="https://skaffold.dev/images/architecture.png"/>
