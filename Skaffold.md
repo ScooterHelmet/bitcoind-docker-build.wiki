@@ -17,8 +17,6 @@ echo "deb [signed-by=/usr/share/keyrings/kubernetes-archive-keyring.gpg] https:/
 sudo apt-get update && \
 sudo apt-get install -y kubectl
 ```
------ 
-## [Install docker](https://linux-packages.com/ubuntu-jammy-jellyfish/package/docker)  
 -----
 ## [Install minikube](https://minikube.sigs.k8s.io/docs/start/)
 ```shell
