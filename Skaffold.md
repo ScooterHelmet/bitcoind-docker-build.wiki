@@ -8,7 +8,7 @@ curl -Lo skaffold https://storage.googleapis.com/skaffold/releases/latest/skaffo
 sudo install skaffold /usr/local/bin/
 ```
 -----
-[Install kubectl](https://linux-packages.com/ubuntu-jammy-jellyfish/package/kubernetes)
+[Install kubectl](https://linux-packages.com/ubuntu-jammy-jellyfish/package/kubernetes). 
 [Install docker](https://linux-packages.com/ubuntu-jammy-jellyfish/package/docker)
 -----
 [Install minikube](https://minikube.sigs.k8s.io/docs/start/)
