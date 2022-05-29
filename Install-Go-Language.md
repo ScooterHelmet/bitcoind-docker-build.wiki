@@ -12,4 +12,5 @@ sudo tar -xf go1.18.1.linux-amd64.tar.gz -C /usr/local && \
 sudo vim /etc/profile
 ```  
 Edit this file (advanced tip: use `sed`)
-- Replace: `export PATH=$PATH:/home/go` with `export PATH=$PATH:/usr/local.go/bin`
+- Replace: `export PATH=$PATH:/home/go` with `export PATH=$PATH:/usr/local.go/bin`  
+Save the file and execute the command `source.profile`
