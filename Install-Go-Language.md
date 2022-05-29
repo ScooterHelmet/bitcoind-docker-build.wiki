@@ -13,4 +13,8 @@ sudo vim /etc/profile
 ```  
 Edit this file (advanced tip: use `sed`)
 - Replace: `export PATH=$PATH:/home/go` with `export PATH=$PATH:/usr/local.go/bin`  
-Save the file and execute the command `source.profile`
+Save the file and execute the commands 
+```shell
+source.profile && \
+go version
+```
