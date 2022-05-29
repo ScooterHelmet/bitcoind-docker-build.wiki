@@ -10,19 +10,16 @@ sudo apt install golang-go
 sudo apt remove --autoremove golang-go
 ```
 -----
-## Install Go (recommended for linux containers). 
+## Install Go (potential use-case w/linux containers). 
+
+Select a version stable binary version of Go and copy link address: https://go.dev/dl/
+- In this example, `https://go.dev/dl/go1.18.2.src.tar.gz`. 
 ```shell
-wget https://golang.org/dl/go1.18.linux-amd64.tar.gz && \
-sudo tar -xf go1.18.1.linux-amd64.tar.gz -C /usr/local && \
-sudo vim /etc/profile
+curl -LO https://go.dev/dl/go1.18.2.src.tar.gz && \
+sudo tar -C /usr/local -xzf go1.18.2.src.tar.gz && \
+export GOROOT=/usr/local/go && \
+export GOPATH=$HOME/go
 ```  
-Edit this file (advanced tip: use `sed`)
-- Replace: `export PATH=$PATH:/home/go` with `export PATH=$PATH:/usr/local.go/bin`  
-Save the file and execute the commands 
-```shell
-source.profile && \
-go version
-```
 -----
 ## Removing Go installed from binary file
 ```shell
