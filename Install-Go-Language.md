@@ -4,6 +4,11 @@
 ```shell
 sudo apt install golang-go
 ```
+
+## Removing Go installed from Ubuntu 22.04
+```shell
+sudo apt remove --autoremove go
+```
 -----
 ## Install Go (recommended for linux containers). 
 ```shell
