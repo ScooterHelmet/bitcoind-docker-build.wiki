@@ -7,7 +7,7 @@ sudo apt install golang-go
 
 ## Removing Go installed from Ubuntu 22.04
 ```shell
-sudo apt remove --autoremove go
+sudo apt remove --autoremove golang-go
 ```
 -----
 ## Install Go (recommended for linux containers). 
