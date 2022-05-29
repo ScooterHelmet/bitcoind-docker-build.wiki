@@ -18,3 +18,8 @@ Save the file and execute the commands
 source.profile && \
 go version
 ```
+-----
+## Removing Go installed from binary file
+```shell
+sudo rm -rf /usr/local/go
+```
