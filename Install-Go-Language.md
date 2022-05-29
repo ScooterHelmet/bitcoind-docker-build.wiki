@@ -11,4 +11,5 @@ wget https://golang.org/dl/go1.18.linux-amd64.tar.gz && \
 sudo tar -xf go1.18.1.linux-amd64.tar.gz -C /usr/local && \
 sudo vim /etc/profile
 ```  
-Edit the file and add: `export PATH=$PATH:/home/go`
+Edit this file (advanced tip: use `sed`)
+- Replace: `export PATH=$PATH:/home/go` with `export PATH=$PATH:/usr/local.go/bin`
