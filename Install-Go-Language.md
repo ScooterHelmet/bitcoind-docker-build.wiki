@@ -18,7 +18,10 @@ Select a version stable binary version of Go and copy link address: https://go.d
 curl -LO https://go.dev/dl/go1.18.2.src.tar.gz && \
 sudo tar -C /usr/local -xzf go1.18.2.src.tar.gz && \
 export GOROOT=/usr/local/go && \
-export GOPATH=$HOME/go
+export GOPATH=$HOME/go && \
+export PATH=$GOPATH/bin:$GOROOT/bin:$PATH && \
+source ~/.bashrc && \
+go version
 ```  
 -----
 ## Removing Go installed from binary file
