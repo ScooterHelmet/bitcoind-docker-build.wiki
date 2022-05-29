@@ -15,8 +15,8 @@ sudo apt remove --autoremove golang-go
 Select a version stable binary version of Go and copy link address: https://go.dev/dl/
 - In this example, `https://go.dev/dl/go1.18.2.linux-amd64.tar.gz`. 
 ```shell
-curl -O https://go.dev/dl/go1.18.2.linux-amd64.tar.gz && \
-tar -xvf go1.18.2.src.tar.gz && \
+curl -LO https://go.dev/dl/go1.18.2.linux-amd64.tar.gz && \
+tar -xvf https://go.dev/dl/go1.18.2.linux-amd64.tar.gz && \
 sudo mv go /usr/local
 ```  
 -----
